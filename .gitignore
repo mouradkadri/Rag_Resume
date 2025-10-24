@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Local Database Files
+chroma_db/
+db_data/
+
+# Data files that should not be committed (like large PDFs)
+# If you want your friends to have these, zip them and share them separately.
+data/resumes/
